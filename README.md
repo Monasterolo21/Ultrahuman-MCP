@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/monasterolo21-ultrahuman-mcp-badge.png)](https://mseep.ai/app/monasterolo21-ultrahuman-mcp)
+
 # Ultrahuman MCP Server
 
 A Model Context Protocol (MCP) server for fetching health and fitness metrics from the Ultrahuman API. Built with TypeScript and designed for production use.
